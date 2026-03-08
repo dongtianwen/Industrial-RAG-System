@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(findstr:*)",
+      "Bash(curl:*)",
+      "Bash(du:*)",
+      "Bash(python:*)",
+      "Bash(tasklist:*)",
+      "Bash(netstat:*)",
+      "Bash(ollama list:*)",
+      "Bash(ollama ps:*)",
+      "Bash(ollama rm:*)",
+      "Bash(ollama pull:*)",
+      "Bash(start:*)",
+      "Bash(where:*)"
+    ]
+  }
+}

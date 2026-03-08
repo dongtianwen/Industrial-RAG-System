@@ -1,0 +1,28 @@
+# Virtual Environment
+venv/
+__pycache__/
+*.pyc
+
+# Local Data and Indexes (to prevent pushing massive files to GitHub)
+faiss_index/
+faiss_index_backup_*/
+industrial_dataset/
+data/
+doc/
+documents/
+*.pdf
+*.csv
+*.xlsx
+*.pkl
+*.faiss
+
+# Logs and Debug outputs
+*.log
+debug_*.txt
+test_output*.log
+
+# Environment variables
+.env
+
+# Models
+models/
